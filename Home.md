@@ -72,7 +72,6 @@ fragile-city-scraper/
 
 - **Game**: [fragile.city](https://fragile.city/)
 - **Turso Database**: [turso.tech](https://turso.tech)
-- **GitHub Repository**: [Your Repo Here]
 
 ---
 
